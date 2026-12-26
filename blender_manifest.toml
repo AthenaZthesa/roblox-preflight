@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "roblox_preflight"
+version = "0.1.0"
+name = "Preflight for Roblox"
+tagline = "Check, fix and export meshes for Roblox Studio"
+maintainer = "AthenaZthesa"
+type = "add-on"
+tags = ["Mesh", "Import-Export", "Game Engine"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export FBX files to a location you choose"
